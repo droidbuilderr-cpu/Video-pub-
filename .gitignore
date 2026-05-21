@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+assets/
+build/
+output/
+*.mp4
+*.webm
+*.mp3
+*.wav
+.DS_Store
+
+# Allow committing the final rendered artifact so it can be downloaded
+!dist/
+!dist/**

@@ -1,0 +1,15 @@
+{
+  "name": "teryaq-bio-video",
+  "version": "1.0.0",
+  "description": "Teryaq Bio Anti Douleur — Tunisian Arabic promo video generator (Pexels + ffmpeg)",
+  "type": "module",
+  "scripts": {
+    "fetch": "node src/fetch.js",
+    "render": "node src/render.js",
+    "build": "node src/fetch.js && node src/render.js",
+    "clean": "rm -rf assets build output"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "Teryaq Bio - Anti Douleur",
+    "lang": "ar-TN",
+    "totalDuration": 40,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "beats": [
+    {
+      "id": 1,
+      "start": 0,
+      "duration": 4,
+      "queries": ["knee pain hand", "person knee pain", "joint pain"],
+      "lines": [
+        { "text": "وجع في ركبتك؟", "style": "hookRed",  "in": 0.2, "out": 1.6 },
+        { "text": "في ضهرك؟",     "style": "hookRed",  "in": 1.7, "out": 2.9 },
+        { "text": "في كتفك؟ 😣",  "style": "hookRed",  "in": 3.0, "out": 4.0 }
+      ],
+      "filter": "darken"
+    },
+    {
+      "id": 2,
+      "start": 4,
+      "duration": 4,
+      "queries": ["elderly back pain", "old man back pain", "senior pain"],
+      "lines": [
+        { "text": "كل نهار نفس القصة؟",       "style": "subtitle", "in": 0.2, "out": 2.2 },
+        { "text": "والدوا ما عادش ينفع...",   "style": "subtitle", "in": 2.3, "out": 4.0 }
+      ],
+      "filter": "darken"
+    },
+    {
+      "id": 3,
+      "start": 8,
+      "duration": 5,
+      "queries": ["herbs nature", "olive tree branch", "green herbs leaves"],
+      "lines": [
+        { "text": "كان نقلك إلي الحلّ...",        "style": "subtitle", "in": 0.2, "out": 2.2 },
+        { "text": "موجود في الطبيعة؟ 🌿",          "style": "headline", "in": 2.3, "out": 5.0 }
+      ],
+      "filter": "lift"
+    },
+    {
+      "id": 4,
+      "start": 13,
+      "duration": 6,
+      "queries": ["green nature slow motion", "olive grove", "natural medicine"],
+      "lines": [
+        { "text": "ترياق بيو",         "style": "brandHuge",  "in": 0.4, "out": 6.0 },
+        { "text": "Anti Douleur",     "style": "brandSub",   "in": 1.2, "out": 6.0 },
+        { "text": "100% طبيعي 🇹🇳",   "style": "brandTag",   "in": 2.2, "out": 6.0 }
+      ],
+      "filter": "lift"
+    },
+    {
+      "id": 5,
+      "start": 19,
+      "duration": 2.33,
+      "queries": ["turmeric powder", "turmeric root", "turmeric spice closeup"],
+      "lines": [
+        { "text": "مستخلص الكركم الطبيعي", "style": "ingredient", "in": 0.1, "out": 2.33 }
+      ],
+      "filter": "warm"
+    },
+    {
+      "id": 6,
+      "start": 21.33,
+      "duration": 2.33,
+      "queries": ["aloe vera plant", "aloe vera leaf gel", "aloe vera closeup"],
+      "lines": [
+        { "text": "الألوفيرا", "style": "ingredient", "in": 0.1, "out": 2.33 }
+      ],
+      "filter": "lift"
+    },
+    {
+      "id": 7,
+      "start": 23.66,
+      "duration": 2.34,
+      "queries": ["camphor essential oil", "white crystals natural", "essential oil dropper"],
+      "lines": [
+        { "text": "الكافور الطبيعي", "style": "ingredient", "in": 0.1, "out": 2.34 }
+      ],
+      "filter": "warm"
+    },
+    {
+      "id": 8,
+      "start": 26,
+      "duration": 6,
+      "queries": ["happy senior running", "active elderly outdoor", "fit older man smile"],
+      "lines": [
+        { "text": "✓ مفعول فيسع",         "style": "checkLine", "in": 0.2, "out": 6.0 },
+        { "text": "✓ بلا أعراض جانبية",  "style": "checkLine2","in": 1.2, "out": 6.0 },
+        { "text": "✓ للعيلة الكل",        "style": "checkLine3","in": 2.2, "out": 6.0 }
+      ],
+      "filter": "vivid"
+    },
+    {
+      "id": 9,
+      "start": 32,
+      "duration": 5,
+      "queries": ["happy family smiling", "family laughing together", "happy elderly couple"],
+      "lines": [
+        { "text": "ارجع لراحتك...",        "style": "headline",  "in": 0.3, "out": 2.5 },
+        { "text": "ارجع لحياتك ❤️",        "style": "headlineGold", "in": 2.6, "out": 5.0 }
+      ],
+      "filter": "vivid"
+    },
+    {
+      "id": 10,
+      "start": 37,
+      "duration": 3,
+      "queries": ["green leaves background", "nature green soft", "olive leaves"],
+      "lines": [
+        { "text": "ترياق بيو",            "style": "brandBig",   "in": 0.1, "out": 3.0 },
+        { "text": "راحتك معانا 🌿",       "style": "brandTag",   "in": 0.6, "out": 3.0 },
+        { "text": "📞 اطلب توا!",         "style": "ctaPill",    "in": 1.2, "out": 3.0 }
+      ],
+      "filter": "lift"
+    }
+  ]
+}
